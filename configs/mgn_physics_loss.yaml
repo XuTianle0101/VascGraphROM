@@ -1,0 +1,10 @@
+inherits: mgn_baseline.yaml
+
+losses:
+  supervised: true
+  conservation_weight: 0.01
+  boundary_weight: 100
+
+physics:
+  projector: true
+  branch_flow_variance: true

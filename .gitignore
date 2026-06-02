@@ -1,0 +1,12 @@
+.DS_Store
+gromenv/
+data_location.txt
+.vscode
+__pycache__
+/models*/
+/results*/
+/images/
+*.eps
+*.pdf
+*.png
+*.log

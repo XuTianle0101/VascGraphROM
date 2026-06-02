@@ -1,0 +1,14 @@
+inherits: mgn_baseline.yaml
+
+ablation:
+  node_features:
+    - area
+    - tangent
+    - type
+    - T
+    - loading
+  edge_features:
+    - rel_position
+    - distance
+  disable_boundary_weighting: false
+  disable_rollout_metric: false
